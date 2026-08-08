@@ -13,7 +13,7 @@ for (let i = 0; i < matrix1.length; i++){
     for(let j = 0; j < matrix1[i].length; j++){
         let sum = matrix1[i][j] + matrix2[i][j]
         if(result[i] === undefined){
-            result = [];
+            result[i] = [];
         }
         result[i].push(sum);
     }
